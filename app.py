@@ -98,6 +98,7 @@ if st.session_state.show_intro:
         st.markdown(
             '<div class="intro"><div class="title">Explore brain tumor segmentation</div>'
             '<p class="muted">Developed by Faith Ambaye</p>'
+            '<p class="muted">Model and data copy from Darien Schettler on Kaggle</p>'
             '<p>Explore anonymized brain MRI scans, inspect the AI segmentation in 2D, '
             'and compare the model output with the physician-provided masks in 3D.</p>'
             '<p class="muted">Tumor labels use a provisional BraTS channel mapping inferred '
