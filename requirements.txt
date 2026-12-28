@@ -1,3 +1,7 @@
+
 numpy
 onnxruntime
 streamlit
+plotly
+scikit-image
+scipy
